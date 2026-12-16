@@ -123,3 +123,11 @@ a:focus-visible, button:focus-visible { outline:2px solid #e2c48f; outline-offse
   .hero-content { min-width:0; max-width:100%; }
   .hero-art { max-width:100%; }
 }
+
+/* MIRA Nail Studio – portfolio preview */
+.preview-mira { position:relative; isolation:isolate; color:#fff; background:#75584b; }
+.preview-mira img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2; }
+.preview-mira::after { content:""; position:absolute; inset:0; background:rgba(48,30,26,.36); z-index:-1; }
+.preview-mira strong { font-family:Georgia,serif; font-weight:400; font-size:72px; letter-spacing:-5px; }
+.preview-mira strong span { color:#f8c5bd; }
+.preview-mira:hover::after { background:rgba(48,30,26,.23); }

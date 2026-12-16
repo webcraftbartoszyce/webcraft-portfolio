@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MIRA Nail Studio — demonstracyjna strona salonu stylizacji paznokci. Projekt WebCraft.">
+<meta name="theme-color" content="#f7f2eb"><title>MIRA Nail Studio — projekt WebCraft</title>
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="demo"><span>Fikcyjny salon · projekt demonstracyjny WebCraft</span><a href="../../index.html#projects">← Powrót do portfolio</a></div>
+<header class="wrap header">
+<a class="brand" href="#main">mira<span>.</span><small>NAIL STUDIO</small></a>
+<button id="menu" class="menu" type="button" aria-controls="nav" aria-expanded="false">Menu ☰</button>
+<nav id="nav" aria-label="Nawigacja"><a href="#uslugi">Usługi</a><a href="#studio">Studio</a><a href="#kontakt">Wizyta</a></nav>
+<a href="#kontakt" class="button header-cta">Zaplanuj wizytę ↗</a>
+</header>
+<main id="main">
+<section class="hero wrap">
+<div class="hero-copy"><p class="eyebrow">MIRA NAIL STUDIO</p><h1>Małe detale.<br><em>Twój własny styl.</em></h1><p>Kameralne studio stylizacji paznokci. Wybierz kolor, który Ci się podoba, i znajdź chwilę dla siebie.</p><div class="actions"><a class="button" href="#kontakt">Zaplanuj wizytę ↗</a><a class="plain" href="#uslugi">Zobacz cennik ↓</a></div></div>
+<figure class="hero-photo"><img src="assets/studio.webp" alt="Wizualizacja jasnego, kremowego studia manicure z różowym fotelem" width="1536" height="1024"><figcaption>Wizualizacja wnętrza salonu</figcaption></figure>
+</section>
+<section class="section wrap" id="uslugi">
+<div class="section-heading"><div><p class="eyebrow">USŁUGI</p><h2>Wybierz to, co lubisz.</h2></div><p>Przykładowy cennik i czas trwania wizyt.</p></div>
+<div class="price-list">
+<article><div><h3>Manicure klasyczny</h3><p>Podstawowa pielęgnacja i malowanie.</p></div><span class="time">45 min</span><strong>70 zł</strong><a href="#kontakt" data-service="classic">Wybierz ↗</a></article>
+<article><div><h3>Manicure hybrydowy</h3><p>Kolor z naszej przykładowej palety.</p></div><span class="time">60 min</span><strong>110 zł</strong><a href="#kontakt" data-service="hybrid">Wybierz ↗</a></article>
+<article><div><h3>Stylizacja ze zdobieniem</h3><p>Indywidualny wzór i kolor.</p></div><span class="time">90 min</span><strong>145 zł</strong><a href="#kontakt" data-service="art">Wybierz ↗</a></article>
+</div>
+</section>
+<section class="studio section" id="studio"><div class="wrap studio-grid">
+<figure><img src="assets/palette.webp" width="1536" height="1024" alt="Wzorniki lakierów w odcieniach różu, bieli, oliwki i burgundu" loading="lazy"><figcaption>Wizualizacja palety kolorów</figcaption></figure>
+<div><p class="eyebrow">PALETA STUDIA</p><h2>Od subtelnych<br>po wyraziste barwy.</h2><p>Przykładowe inspiracje kolorystyczne. Wybierz próbkę, aby zobaczyć jej nazwę.</p><div class="swatches" aria-label="Wybór koloru"><button type="button" data-color="Pudrowy róż" style="--swatch:#d4a297" aria-label="Pudrowy róż" aria-pressed="true"></button><button type="button" data-color="Terakota" style="--swatch:#a9634b" aria-label="Terakota" aria-pressed="false"></button><button type="button" data-color="Mleczna biel" style="--swatch:#f2e7d6" aria-label="Mleczna biel" aria-pressed="false"></button><button type="button" data-color="Oliwka" style="--swatch:#767650" aria-label="Oliwka" aria-pressed="false"></button><button type="button" data-color="Burgund" style="--swatch:#672d3a" aria-label="Burgund" aria-pressed="false"></button></div><p id="color" class="color-label" aria-live="polite">Pudrowy róż</p></div>
+</div></section>
+<section class="section wrap booking" id="kontakt"><div><p class="eyebrow">WIZYTA</p><h2>Zaplanuj swoją wizytę.</h2><p>Wybierz usługę, dzień i przykładową godzinę. Zobacz, jak mogłaby działać rezerwacja w prawdziwym salonie.</p><p class="notice">To wyłącznie demo: terminy są fikcyjne, żadne dane nie są wysyłane, a wizyta nie jest rezerwowana.</p></div>
+<form id="booking"><label for="service">Usługa</label><select id="service"><option value="classic">Manicure klasyczny</option><option value="hybrid">Manicure hybrydowy</option><option value="art">Stylizacja ze zdobieniem</option></select><div class="fields"><div><label for="day">Data</label><input id="day" type="date" required></div><div><label for="slot">Przykładowa godzina</label><select id="slot"><option>10:00</option><option>12:00</option><option>14:00</option><option>16:00</option></select></div></div><div class="summary"><span id="duration">45 min</span><output id="price">70 zł</output></div><button class="button" type="submit">Pokaż podsumowanie ↗</button><p class="feedback" id="feedback" role="status"></p></form>
+</section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#main">mira<span>.</span></a><p>Projekt demonstracyjny WebCraft · wizualizacje AI</p><a href="../../index.html#projects">← Portfolio</a></footer>
+</body></html>
