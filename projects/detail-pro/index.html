@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DETAIL PRO — demonstracyjna strona studia autodetailingu, projekt WebCraft.">
+<meta name="theme-color" content="#111110">
+<title>DETAIL PRO — Autodetailing | WebCraft demo</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="demo"><span>Projekt demonstracyjny WebCraft · fikcyjne studio</span><a href="../../index.html#projects">← Powrót do portfolio</a></div>
+<header class="wrap header">
+<a class="logo" href="#main">DETAIL<span>PRO.</span><small>AUTO DETAILING STUDIO</small></a>
+<button id="menu" class="menu" type="button" aria-controls="nav" aria-expanded="false">Menu <span>☰</span></button>
+<nav id="nav" aria-label="Nawigacja"><a href="#services">Usługi</a><a href="#gallery">Galeria</a><a href="#process">Jak pracujemy</a><a class="nav-cta" href="#estimate">Wyceń usługę ↗</a></nav>
+</header>
+<main id="main">
+<section class="hero">
+<div class="hero-photo"></div>
+<div class="wrap hero-inner">
+<p class="kicker"><span></span> PROFESJONALNA PIELĘGNACJA AUT</p>
+<h1>Perfekcja<br>w każdym<br><em>detalu.</em></h1>
+<p class="hero-copy">Przywróć głębię lakieru, świeżość wnętrza i blask, który robi różnicę.</p>
+<div class="actions"><a class="button" href="#estimate">Sprawdź wycenę ↗</a><a class="secondary" href="#services">Poznaj usługi ↓</a></div>
+</div>
+</section>
+<section class="benefits"><div class="wrap benefits-inner"><span>Precyzyjne wykończenie</span><span>Ochrona lakieru</span><span>Indywidualny zakres usług</span></div></section>
+<section class="wrap section" id="services">
+<div class="section-top"><div><p class="kicker">USŁUGI I CENNIK</p><h2>Twój samochód.<br><em>Nowy standard.</em></h2></div><p>Wybierz zakres pielęgnacji. Kwoty poniżej to przykładowy cennik projektu demonstracyjnego.</p></div>
+<div class="services">
+<article><p class="num">01 / WNĘTRZE</p><h3>Detailing wnętrza</h3><p>Dokładne czyszczenie, pielęgnacja tapicerki i odświeżenie wnętrza.</p><div class="price">od <strong>250 zł</strong></div><a href="#estimate" data-service="interior">Wybierz usługę ↗</a></article>
+<article><p class="num">02 / LAKIER</p><h3>Korekta lakieru</h3><p>Polerowanie powierzchni i przywracanie głębi koloru oraz połysku.</p><div class="price">od <strong>500 zł</strong></div><a href="#estimate" data-service="paint">Wybierz usługę ↗</a></article>
+<article><p class="num">03 / OCHRONA</p><h3>Powłoka ceramiczna</h3><p>Wykończenie i zabezpieczenie lakieru przed codziennymi zabrudzeniami.</p><div class="price">od <strong>900 zł</strong></div><a href="#estimate" data-service="ceramic">Wybierz usługę ↗</a></article>
+</div>
+</section>
+<section id="gallery" class="gallery">
+<div class="wrap section">
+<div class="section-top"><div><p class="kicker">GALERIA</p><h2>Blask, który<br><em>widać.</em></h2></div><p>Wizualizacje wygenerowane na potrzeby portfolio — nie są zdjęciami prawdziwych realizacji.</p></div>
+<div class="photos"><figure><img src="assets/hero.webp" alt="Wizualizacja wypolerowanego czarnego auta w studiu" loading="lazy"><figcaption>Lakier i wykończenie</figcaption></figure><figure><img src="assets/finish.webp" alt="Wizualizacja pielęgnacji lakieru mikrofibrą" loading="lazy"><figcaption>Dbałość o szczegóły</figcaption></figure></div>
+</div>
+</section>
+<section id="process" class="wrap section">
+<div class="section-top"><div><p class="kicker">JAK PRACUJEMY</p><h2>Od pierwszego<br><em>kontaktu do efektu.</em></h2></div></div>
+<ol class="steps"><li><strong>01</strong><h3>Ocena auta</h3><p>Ustalamy potrzeby i stan samochodu.</p></li><li><strong>02</strong><h3>Dobór usług</h3><p>Przygotowujemy zakres prac i wycenę.</p></li><li><strong>03</strong><h3>Pielęgnacja</h3><p>Realizujemy uzgodniony zakres.</p></li><li><strong>04</strong><h3>Odbiór</h3><p>Sprawdzamy efekt i omawiamy pielęgnację.</p></li></ol>
+</section>
+<section class="estimate" id="estimate"><div class="wrap section estimate-grid">
+<div><p class="kicker">WSTĘPNA WYCENA</p><h2>Gotowy na<br><em>zmianę?</em></h2><p>Sprawdź orientacyjną cenę na podstawie wybranej usługi i rozmiaru pojazdu.</p><p class="muted">To kalkulator demonstracyjny. Nie wysyła zapytania, nie zbiera danych i nie dokonuje rezerwacji.</p></div>
+<form id="calculator"><label for="service">Usługa</label><select id="service"><option value="interior">Detailing wnętrza</option><option value="paint">Korekta lakieru</option><option value="ceramic">Powłoka ceramiczna</option></select><label for="vehicle">Wielkość samochodu</label><select id="vehicle"><option value="small">Mały / kompaktowy</option><option value="medium">Sedan / kombi</option><option value="large">SUV / duży samochód</option></select><div class="total"><span>Orientacyjnie od</span><output id="result" aria-live="polite">250 zł</output></div><button class="button" type="submit">Oblicz cenę ↗</button><p class="muted" id="feedback" aria-live="polite">Przykładowe kwoty, ostateczna cena wymaga oględzin.</p></form>
+</div></section>
+</main>
+<footer class="wrap footer"><a class="logo" href="#main">DETAIL<span>PRO.</span></a><p>Projekt demonstracyjny WebCraft · zdjęcia wygenerowane AI</p><a href="../../index.html#projects">← Portfolio</a></footer>
+</body></html>
