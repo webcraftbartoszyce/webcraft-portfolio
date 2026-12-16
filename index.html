@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WebCraft — nowoczesne strony internetowe dla małych firm.">
+  <title>WebCraft — Strony internetowe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="logo">Web<span>Craft.</span></a>
+    <nav>
+      <a href="#home" data-i18n="navHome">Start</a>
+      <a href="#services" data-i18n="navServices">Usługi</a>
+      <a href="#projects" data-i18n="navProjects">Projekty</a>
+      <a href="#about" data-i18n="navAbout">O mnie</a>
+      <a href="#contact" class="nav-button" data-i18n="navContact">Kontakt ↗</a>
+    </nav>
+    <div class="language-switch" aria-label="Choose language">
+      <button class="lang-btn active" type="button" data-lang="pl" aria-pressed="true">PL</button>
+      <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="status"><span class="status-dot"></span><span data-i18n="status">Dostępny do współpracy</span></div>
+        <p class="eyebrow">WEB DESIGN &amp; DEVELOPMENT</p>
+        <h1 data-i18n="heroTitle">Tworzę strony,<br>które robią<br><span class="gradient-text">wrażenie.</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">Nowoczesne strony internetowe dla firm i ludzi z pomysłem.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="button button-primary" data-i18n="heroProjects">Zobacz projekty ↗</a>
+          <a href="#contact" class="button button-secondary" data-i18n="heroContact">Porozmawiajmy</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-card">
+          <span class="art-label">CREATIVE DIGITAL STUDIO</span>
+          <div class="art-symbol">W<span>.</span></div>
+          <p>Ideas into websites.</p><div class="art-line"></div>
+          <span class="art-bottom">DESIGN · CODE · CREATE</span>
+        </div>
+        <div class="floating-tag tag-one">HTML / CSS</div>
+        <div class="floating-tag tag-two">CREATIVE ✳</div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="servicesEyebrow">CZYM SIĘ ZAJMUJĘ</p>
+        <h2 data-i18n="servicesTitle">Pomagam markom <span class="gradient-text">zaistnieć online.</span></h2>
+        <p data-i18n="servicesDescription">Proste rozwiązania, dobry design i przejrzysta komunikacja.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon purple">01</div>
+          <h3 data-i18n="service1Title">Strony wizytówki</h3>
+          <p>Business websites</p>
+          <span data-i18n="service1Text">Estetyczne strony prezentujące Twoją firmę i ofertę.</span>
+        </article>
+        <article class="service-card">
+          <div class="service-icon orange">02</div>
+          <h3 data-i18n="service2Title">Strony usługowe</h3>
+          <p>Service websites</p>
+          <span data-i18n="service2Text">Przejrzyste prezentacje usług, które ułatwiają kontakt.</span>
+        </article>
+        <article class="service-card">
+          <div class="service-icon green">03</div>
+          <h3 data-i18n="service3Title">Responsywny design</h3>
+          <p>Responsive design</p>
+          <span data-i18n="service3Text">Strony dopasowane do komputerów, tabletów i telefonów.</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="projectsEyebrow">WYBRANE PROJEKTY</p>
+        <h2 data-i18n="projectsTitle">Pomysły zamienione w <span class="gradient-text">design.</span></h2>
+        <p data-i18n="projectsDescription">Przykładowe projekty koncepcyjne.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card barber-card">
+          <a class="project-preview preview-barber" href="projects/gentleman-barber/index.html" aria-label="GENTLEMAN BARBER — demo">
+            <span class="barber-monogram">GB</span>
+            <strong>GENTLEMAN <span>BARBER</span></strong>
+            <span class="preview-caption" data-i18n="barberDemo">PROJEKT DEMONSTRACYJNY</span>
+          </a>
+          <div class="project-info">
+            <div>
+              <h3>Gentleman Barber</h3>
+              <p data-i18n="barberDescription">Strona salonu barberskiego — czerń i złoto, cennik, galeria i kontakt.</p>
+              <a class="button button-secondary project-link" href="projects/gentleman-barber/index.html" data-i18n="barberLink">Zobacz działający projekt ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview preview-one">
+            <span class="preview-small">DETAILING STUDIO</span>
+            <strong>DETAIL<span>PRO.</span></strong>
+            <span class="preview-caption">PERFECT FINISH. EVERY TIME.</span>
+          </div>
+          <div class="project-info">
+            <div><h3>Detail Pro</h3><p data-i18n="project1Text">Koncepcja graficzna — bez osobnej strony</p></div>
+            <span class="project-number">01</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview preview-two">
+            <span class="preview-small">COFFEE &amp; MORE</span>
+            <strong>Daily<span>☕</span></strong>
+            <span class="preview-caption">YOUR DAILY MOMENT.</span>
+          </div>
+          <div class="project-info">
+            <div><h3>Daily Coffee</h3><p data-i18n="project2Text">Koncepcja graficzna — bez osobnej strony</p></div>
+            <span class="project-number">02</span>
+          </div>
+        </article>
+      </div>
+      <p class="disclaimer" data-i18n="conceptNote">To projekty demonstracyjne — nie są realizacjami dla prawdziwych klientów.</p>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-mark">W.</div>
+      <div class="about-content">
+        <p class="eyebrow" data-i18n="aboutEyebrow">O MNIE</p>
+        <h2 data-i18n="aboutTitle">Technologia spotyka się z <span class="gradient-text">kreatywnością.</span></h2>
+        <p data-i18n="aboutText1">Cześć! Jestem początkującym twórcą stron internetowych. Rozwijam swoje umiejętności w HTML i CSS, tworząc nowoczesne i estetyczne projekty.</p>
+        <p data-i18n="aboutText2">Stawiam na przejrzysty układ, responsywność i dobry kontakt podczas pracy nad projektem.</p>
+        <div class="tech-list"><span>HTML5</span><span>CSS3</span><span>Responsive Design</span><span>Web Design</span></div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow" data-i18n="contactEyebrow">WSPÓŁPRACUJMY</p>
+      <h2 data-i18n="contactTitle">Masz pomysł?<br><span class="gradient-text">Zbudujmy go.</span></h2>
+      <p data-i18n="contactText">Porozmawiajmy o Twojej stronie internetowej.</p>
+      <a href="mailto:webcraft.bartoszyce@gmail.com " class="button button-primary" data-i18n="contactButton">Napisz do mnie ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="logo">Web<span>Craft.</span></a>
+    <p>© 2026 WebCraft. <span data-i18n="footerText">Portfolio koncepcyjne.</span></p>
+    <a href="#home" data-i18n="backToTop">Powrót na górę ↑</a>
+  </footer>
+</body>
+</html>
