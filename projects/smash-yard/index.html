@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="SMASH YARD – demonstracyjny projekt burgerowni od WebCraft.">
 <title>SMASH YARD — Burgerownia | Demo WebCraft</title>
-<link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="script.js?v=3" defer></script>
 </head>
 <body>
 <div class="demo"><span>Projekt demonstracyjny WebCraft · fikcyjna restauracja</span><a href="../../index.html#projects">← Portfolio</a></div>
 <header class="wrap header">
 <a class="logo" href="#" aria-label="Smash Yard strona główna">SMASH<span>YARD.</span></a>
-<nav aria-label="Nawigacja"><a href="#menu">Menu</a><a href="#o-nas">O nas</a><a href="#koszyk" class="nav-cta cart-nav">Koszyk <span id="cart-count">0</span></a></nav>
+<nav aria-label="Nawigacja"><a href="#menu">Menu</a><a href="#o-nas">O nas</a><button type="button" class="nav-cta cart-nav" data-open-cart aria-haspopup="dialog">Koszyk <span id="cart-count">0</span></button></nav>
 </header>
 <main>
 <section class="hero wrap" aria-labelledby="hero">
@@ -34,32 +34,17 @@
 <button type="button" class="filter" data-filter="drink" aria-pressed="false">Napoje</button>
 </div>
 <div class="menu-grid">
-<article class="menu-item" data-category="burger"><div><span class="tag">KLASYK</span><h3>Classic Smash</h3><p>Wołowina, cheddar, ogórek, cebula, sos house.</p></div><div class="item-actions"><strong>26 zł</strong><button type="button" class="add-btn" data-item="classic">Dodaj <span aria-hidden="true">+</span></button></div></article>
-<article class="menu-item" data-category="burger"><div><span class="tag">DOUBLE</span><h3>Double Trouble</h3><p>Podwójna wołowina, podwójny cheddar, ogórek i sos house.</p></div><div class="item-actions"><strong>34 zł</strong><button type="button" class="add-btn" data-item="double">Dodaj <span aria-hidden="true">+</span></button></div></article>
-<article class="menu-item" data-category="burger"><div><h3>Hot Yard</h3><p>Wołowina, cheddar, jalapeño, pikantny sos.</p></div><div class="item-actions"><strong>30 zł</strong><button type="button" class="add-btn" data-item="hot">Dodaj <span aria-hidden="true">+</span></button></div></article>
-<article class="menu-item" data-category="burger"><div><h3>Onion Smash</h3><p>Wołowina, smażona cebula, cheddar, musztarda.</p></div><div class="item-actions"><strong>29 zł</strong><button type="button" class="add-btn" data-item="onion">Dodaj <span aria-hidden="true">+</span></button></div></article>
-<article class="menu-item" data-category="side"><div><h3>Golden Fries</h3><p>Chrupiące frytki z solą.</p></div><div class="item-actions"><strong>12 zł</strong><button type="button" class="add-btn" data-item="fries">Dodaj <span aria-hidden="true">+</span></button></div></article>
-<article class="menu-item" data-category="side"><div><h3>Loaded Fries</h3><p>Frytki z sosem serowym i prażoną cebulką.</p></div><div class="item-actions"><strong>19 zł</strong><button type="button" class="add-btn" data-item="loaded">Dodaj <span aria-hidden="true">+</span></button></div></article>
-<article class="menu-item" data-category="drink"><div><h3>Domowa lemoniada</h3><p>Cytryna, mięta, lód.</p></div><div class="item-actions"><strong>12 zł</strong><button type="button" class="add-btn" data-item="lemonade">Dodaj <span aria-hidden="true">+</span></button></div></article>
-<article class="menu-item" data-category="drink"><div><h3>Napój 330 ml</h3><p>Cola lub napój cytrynowy.</p></div><div class="item-actions"><strong>8 zł</strong><button type="button" class="add-btn" data-item="soda">Dodaj <span aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="burger"><div><span class="tag">KLASYK</span><h3>Classic Smash</h3><p>Wołowina, cheddar, ogórek, cebula, sos house.</p></div><div class="item-actions"><strong>26 zł</strong><button type="button" class="add-btn" data-item="classic"><span class="add-label">Dodaj</span><span class="add-plus" aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="burger"><div><span class="tag">DOUBLE</span><h3>Double Trouble</h3><p>Podwójna wołowina, podwójny cheddar, ogórek i sos house.</p></div><div class="item-actions"><strong>34 zł</strong><button type="button" class="add-btn" data-item="double"><span class="add-label">Dodaj</span><span class="add-plus" aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="burger"><div><h3>Hot Yard</h3><p>Wołowina, cheddar, jalapeño, pikantny sos.</p></div><div class="item-actions"><strong>30 zł</strong><button type="button" class="add-btn" data-item="hot"><span class="add-label">Dodaj</span><span class="add-plus" aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="burger"><div><h3>Onion Smash</h3><p>Wołowina, smażona cebula, cheddar, musztarda.</p></div><div class="item-actions"><strong>29 zł</strong><button type="button" class="add-btn" data-item="onion"><span class="add-label">Dodaj</span><span class="add-plus" aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="side"><div><h3>Golden Fries</h3><p>Chrupiące frytki z solą.</p></div><div class="item-actions"><strong>12 zł</strong><button type="button" class="add-btn" data-item="fries"><span class="add-label">Dodaj</span><span class="add-plus" aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="side"><div><h3>Loaded Fries</h3><p>Frytki z sosem serowym i prażoną cebulką.</p></div><div class="item-actions"><strong>19 zł</strong><button type="button" class="add-btn" data-item="loaded"><span class="add-label">Dodaj</span><span class="add-plus" aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="drink"><div><h3>Domowa lemoniada</h3><p>Cytryna, mięta, lód.</p></div><div class="item-actions"><strong>12 zł</strong><button type="button" class="add-btn" data-item="lemonade"><span class="add-label">Dodaj</span><span class="add-plus" aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="drink"><div><h3>Napój 330 ml</h3><p>Cola lub napój cytrynowy.</p></div><div class="item-actions"><strong>8 zł</strong><button type="button" class="add-btn" data-item="soda"><span class="add-label">Dodaj</span><span class="add-plus" aria-hidden="true">+</span></button></div></article>
 </div>
 <p id="menu-status" class="sr-only" aria-live="polite"></p>
 </section>
-<section id="koszyk" class="order-section" aria-labelledby="order-title">
-<div class="wrap order-grid">
-<div class="order-intro"><p class="eyebrow">ZAMÓWIENIE ONLINE</p><h2 id="order-title">TWÓJ<br>KOSZYK<span>.</span></h2><p>Wybierz burgery i dodatki z menu, a potem sprawdź podsumowanie zamówienia.</p><p class="order-demo">Tryb demo — bez prawdziwych zamówień, płatności i danych osobowych.</p><a class="text-link order-link" href="#menu">Dodaj coś z menu ↗</a></div>
-<div class="basket">
-<div class="basket-head"><h3>Twoje zamówienie</h3><button type="button" class="clear-cart" id="clear-cart" disabled>Wyczyść</button></div>
-<div id="cart-items"><p class="empty-cart">Twój koszyk jest pusty. Wybierz coś pysznego z menu!</p></div>
-<fieldset class="order-method"><legend>Odbiór zamówienia</legend><label><input type="radio" name="method" value="Na wynos" checked> Na wynos</label><label><input type="radio" name="method" value="Na miejscu"> Na miejscu</label></fieldset>
-<div class="basket-total"><span>Razem</span><strong id="cart-total">0 zł</strong></div>
-<button type="button" class="btn checkout-btn" id="checkout" disabled>Złóż zamówienie testowe <span aria-hidden="true">→</span></button>
-<p class="basket-note">Nic nie zostanie wysłane do restauracji.</p>
-<div id="order-result" class="order-result" role="status" hidden></div>
-</div>
-</div>
-</section>
-<div id="cart-status" class="sr-only" aria-live="polite"></div>
 <section class="story" id="o-nas">
 <div class="wrap story-grid"><img src="assets/fries.webp" loading="lazy" alt="Złociste chrupiące frytki na papierze w kratkę">
 <div class="story-copy"><p class="eyebrow">PROSTO Z GRILLA</p><h2>DOBRE<br>DO OSTATNIEGO<br>KĘSA<span>.</span></h2><p>SMASH YARD stawia na prostotę: mocno przypieczone burgery, wyraziste sosy i klasyczne dodatki.</p><a href="#menu" class="text-link">Wróć do menu ↗</a></div></div>
@@ -67,5 +52,27 @@
 <section id="lokal" class="wrap visit"><div><p class="eyebrow">NA MIEJSCU / NA WYNOS</p><h2>WPADNIJ<br>NA SMASHA<span>.</span></h2></div><div class="visit-info"><h3>Twój lokal tutaj</h3><p>W docelowej stronie znajdą się prawdziwy adres, godziny otwarcia, mapa i kontakt do restauracji.</p><p class="notice">To demonstracja — koszyk umożliwia wyłącznie symulację zamówienia.</p><a class="btn dark" href="../../index.html#contact">Kontakt z WebCraft ↗</a></div></section>
 </main>
 <footer><div class="wrap footer"><a class="logo" href="#">SMASH<span>YARD.</span></a><p>Projekt koncepcyjny · WebCraft</p><a href="../../index.html#projects">Wróć do portfolio ↑</a></div></footer>
+<button type="button" id="cart-bar" class="cart-bar" data-open-cart aria-haspopup="dialog" hidden>
+<span class="bar-count" id="bar-count">0</span><span class="bar-label">Zobacz koszyk</span><strong id="bar-total">0,00 zł</strong><span aria-hidden="true">→</span>
+</button>
+<dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title">
+<div class="cart-panel">
+<header class="cart-header"><div><p class="cart-kicker">SMASH YARD / ZAMÓWIENIE</p><h2 id="cart-title">Twój koszyk<span>.</span></h2></div><button type="button" class="cart-close" id="close-cart" aria-label="Zamknij koszyk" autofocus>×</button></header>
+<div id="basket-view" class="cart-view">
+<div class="cart-scroll">
+<div class="cart-list" id="cart-items"></div>
+<div class="cart-mode" id="cart-mode"><p>Sposób odbioru</p><div class="mode-options"><label><input type="radio" name="method" value="Na wynos" checked><span>Na wynos</span></label><label><input type="radio" name="method" value="Na miejscu"><span>Na miejscu</span></label></div></div>
+<button type="button" class="clear-cart" id="clear-cart">Wyczyść koszyk</button>
+</div>
+<div class="cart-bottom"><div class="cart-total"><span>Razem</span><strong id="cart-total">0,00 zł</strong></div><button type="button" id="checkout" class="cart-primary" disabled>Przejdź do podsumowania <span>→</span></button><button type="button" id="continue-shopping" class="cart-secondary">Wróć do menu</button><p class="cart-note">Projekt demo · bez płatności i wysyłania zamówień</p></div>
+</div>
+<div id="review-view" class="cart-view" hidden>
+<div class="cart-scroll"><h3 class="review-heading">Podsumowanie</h3><div id="review-lines"></div><div class="review-method"><span>Odbiór</span><strong id="review-method"></strong></div><div class="cart-total"><span>Razem</span><strong id="review-total"></strong></div></div>
+<div class="cart-bottom"><button type="button" id="confirm-order" class="cart-primary">Potwierdź zamówienie testowe <span>→</span></button><button type="button" id="back-to-cart" class="cart-secondary">Wróć do koszyka</button><p class="cart-note">To tylko symulacja. Żadne dane nie zostaną wysłane.</p></div>
+</div>
+<div id="success-view" class="cart-view" hidden><div class="success-content"><div class="success-check" aria-hidden="true">✓</div><h3>Gotowe!</h3><p>Zamówienie demonstracyjne potwierdzone.</p><div id="success-summary"></div><p class="cart-note">Nie wysłano prawdziwego zamówienia ani płatności.</p><button type="button" id="done-order" class="cart-primary">Wróć do menu <span>→</span></button></div></div>
+</div></dialog>
+<p id="cart-status" class="sr-only" aria-live="polite"></p>
+<noscript><p class="noscript-note">Aby wypróbować koszyk, włącz JavaScript w przeglądarce.</p></noscript>
 </body>
 </html>
