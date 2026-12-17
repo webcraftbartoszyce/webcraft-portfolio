@@ -12,7 +12,7 @@
 <div class="demo"><span>Projekt demonstracyjny WebCraft · fikcyjna restauracja</span><a href="../../index.html#projects">← Portfolio</a></div>
 <header class="wrap header">
 <a class="logo" href="#" aria-label="Smash Yard strona główna">SMASH<span>YARD.</span></a>
-<nav aria-label="Nawigacja"><a href="#menu">Menu</a><a href="#o-nas">O nas</a><a href="#lokal" class="nav-cta">Odwiedź nas ↗</a></nav>
+<nav aria-label="Nawigacja"><a href="#menu">Menu</a><a href="#o-nas">O nas</a><a href="#koszyk" class="nav-cta cart-nav">Koszyk <span id="cart-count">0</span></a></nav>
 </header>
 <main>
 <section class="hero wrap" aria-labelledby="hero">
@@ -20,7 +20,7 @@
 <p class="eyebrow"><span class="dot"></span> STREET FOOD / SMASH BURGERS</p>
 <h1 id="hero">MAŁO<br>GADANIA.<br><em>DUŻO SMAKU.</em></h1>
 <p>Chrupiące brzegi. Roztopiony cheddar. Miękka bułka. Smash burgery bez zbędnych dodatków.</p>
-<a class="btn" href="#menu">Sprawdź menu <span>↘</span></a>
+<a class="btn" href="#menu">Zamów burgera <span>↘</span></a>
 </div>
 <div class="hero-image"><img src="assets/burger.webp" alt="Podwójny smash burger z cheddarem i ogórkiem"><span class="image-label">THE CLASSIC DOUBLE</span></div>
 </section>
@@ -34,22 +34,37 @@
 <button type="button" class="filter" data-filter="drink" aria-pressed="false">Napoje</button>
 </div>
 <div class="menu-grid">
-<article class="menu-item" data-category="burger"><div><span class="tag">KLASYK</span><h3>Classic Smash</h3><p>Wołowina, cheddar, ogórek, cebula, sos house.</p></div><strong>26 zł</strong></article>
-<article class="menu-item" data-category="burger"><div><span class="tag">DOUBLE</span><h3>Double Trouble</h3><p>Podwójna wołowina, podwójny cheddar, ogórek i sos house.</p></div><strong>34 zł</strong></article>
-<article class="menu-item" data-category="burger"><div><h3>Hot Yard</h3><p>Wołowina, cheddar, jalapeño, pikantny sos.</p></div><strong>30 zł</strong></article>
-<article class="menu-item" data-category="burger"><div><h3>Onion Smash</h3><p>Wołowina, smażona cebula, cheddar, musztarda.</p></div><strong>29 zł</strong></article>
-<article class="menu-item" data-category="side"><div><h3>Golden Fries</h3><p>Chrupiące frytki z solą.</p></div><strong>12 zł</strong></article>
-<article class="menu-item" data-category="side"><div><h3>Loaded Fries</h3><p>Frytki z sosem serowym i prażoną cebulką.</p></div><strong>19 zł</strong></article>
-<article class="menu-item" data-category="drink"><div><h3>Domowa lemoniada</h3><p>Cytryna, mięta, lód.</p></div><strong>12 zł</strong></article>
-<article class="menu-item" data-category="drink"><div><h3>Napój 330 ml</h3><p>Cola lub napój cytrynowy.</p></div><strong>8 zł</strong></article>
+<article class="menu-item" data-category="burger"><div><span class="tag">KLASYK</span><h3>Classic Smash</h3><p>Wołowina, cheddar, ogórek, cebula, sos house.</p></div><div class="item-actions"><strong>26 zł</strong><button type="button" class="add-btn" data-item="classic">Dodaj <span aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="burger"><div><span class="tag">DOUBLE</span><h3>Double Trouble</h3><p>Podwójna wołowina, podwójny cheddar, ogórek i sos house.</p></div><div class="item-actions"><strong>34 zł</strong><button type="button" class="add-btn" data-item="double">Dodaj <span aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="burger"><div><h3>Hot Yard</h3><p>Wołowina, cheddar, jalapeño, pikantny sos.</p></div><div class="item-actions"><strong>30 zł</strong><button type="button" class="add-btn" data-item="hot">Dodaj <span aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="burger"><div><h3>Onion Smash</h3><p>Wołowina, smażona cebula, cheddar, musztarda.</p></div><div class="item-actions"><strong>29 zł</strong><button type="button" class="add-btn" data-item="onion">Dodaj <span aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="side"><div><h3>Golden Fries</h3><p>Chrupiące frytki z solą.</p></div><div class="item-actions"><strong>12 zł</strong><button type="button" class="add-btn" data-item="fries">Dodaj <span aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="side"><div><h3>Loaded Fries</h3><p>Frytki z sosem serowym i prażoną cebulką.</p></div><div class="item-actions"><strong>19 zł</strong><button type="button" class="add-btn" data-item="loaded">Dodaj <span aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="drink"><div><h3>Domowa lemoniada</h3><p>Cytryna, mięta, lód.</p></div><div class="item-actions"><strong>12 zł</strong><button type="button" class="add-btn" data-item="lemonade">Dodaj <span aria-hidden="true">+</span></button></div></article>
+<article class="menu-item" data-category="drink"><div><h3>Napój 330 ml</h3><p>Cola lub napój cytrynowy.</p></div><div class="item-actions"><strong>8 zł</strong><button type="button" class="add-btn" data-item="soda">Dodaj <span aria-hidden="true">+</span></button></div></article>
 </div>
 <p id="menu-status" class="sr-only" aria-live="polite"></p>
 </section>
+<section id="koszyk" class="order-section" aria-labelledby="order-title">
+<div class="wrap order-grid">
+<div class="order-intro"><p class="eyebrow">ZAMÓWIENIE ONLINE</p><h2 id="order-title">TWÓJ<br>KOSZYK<span>.</span></h2><p>Wybierz burgery i dodatki z menu, a potem sprawdź podsumowanie zamówienia.</p><p class="order-demo">Tryb demo — bez prawdziwych zamówień, płatności i danych osobowych.</p><a class="text-link order-link" href="#menu">Dodaj coś z menu ↗</a></div>
+<div class="basket">
+<div class="basket-head"><h3>Twoje zamówienie</h3><button type="button" class="clear-cart" id="clear-cart" disabled>Wyczyść</button></div>
+<div id="cart-items"><p class="empty-cart">Twój koszyk jest pusty. Wybierz coś pysznego z menu!</p></div>
+<fieldset class="order-method"><legend>Odbiór zamówienia</legend><label><input type="radio" name="method" value="Na wynos" checked> Na wynos</label><label><input type="radio" name="method" value="Na miejscu"> Na miejscu</label></fieldset>
+<div class="basket-total"><span>Razem</span><strong id="cart-total">0 zł</strong></div>
+<button type="button" class="btn checkout-btn" id="checkout" disabled>Złóż zamówienie testowe <span aria-hidden="true">→</span></button>
+<p class="basket-note">Nic nie zostanie wysłane do restauracji.</p>
+<div id="order-result" class="order-result" role="status" hidden></div>
+</div>
+</div>
+</section>
+<div id="cart-status" class="sr-only" aria-live="polite"></div>
 <section class="story" id="o-nas">
 <div class="wrap story-grid"><img src="assets/fries.webp" loading="lazy" alt="Złociste chrupiące frytki na papierze w kratkę">
 <div class="story-copy"><p class="eyebrow">PROSTO Z GRILLA</p><h2>DOBRE<br>DO OSTATNIEGO<br>KĘSA<span>.</span></h2><p>SMASH YARD stawia na prostotę: mocno przypieczone burgery, wyraziste sosy i klasyczne dodatki.</p><a href="#menu" class="text-link">Wróć do menu ↗</a></div></div>
 </section>
-<section id="lokal" class="wrap visit"><div><p class="eyebrow">NA MIEJSCU / NA WYNOS</p><h2>WPADNIJ<br>NA SMASHA<span>.</span></h2></div><div class="visit-info"><h3>Twój lokal tutaj</h3><p>W docelowej stronie znajdą się prawdziwy adres, godziny otwarcia, mapa i kontakt do restauracji.</p><p class="notice">To demonstracja — nie przyjmujemy zamówień.</p><a class="btn dark" href="../../index.html#contact">Kontakt z WebCraft ↗</a></div></section>
+<section id="lokal" class="wrap visit"><div><p class="eyebrow">NA MIEJSCU / NA WYNOS</p><h2>WPADNIJ<br>NA SMASHA<span>.</span></h2></div><div class="visit-info"><h3>Twój lokal tutaj</h3><p>W docelowej stronie znajdą się prawdziwy adres, godziny otwarcia, mapa i kontakt do restauracji.</p><p class="notice">To demonstracja — koszyk umożliwia wyłącznie symulację zamówienia.</p><a class="btn dark" href="../../index.html#contact">Kontakt z WebCraft ↗</a></div></section>
 </main>
 <footer><div class="wrap footer"><a class="logo" href="#">SMASH<span>YARD.</span></a><p>Projekt koncepcyjny · WebCraft</p><a href="../../index.html#projects">Wróć do portfolio ↑</a></div></footer>
 </body>
