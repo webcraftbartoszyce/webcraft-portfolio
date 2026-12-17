@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SMASH YARD – demonstracyjny projekt burgerowni od WebCraft.">
+<title>SMASH YARD — Burgerownia | Demo WebCraft</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="demo"><span>Projekt demonstracyjny WebCraft · fikcyjna restauracja</span><a href="../../index.html#projects">← Portfolio</a></div>
+<header class="wrap header">
+<a class="logo" href="#" aria-label="Smash Yard strona główna">SMASH<span>YARD.</span></a>
+<nav aria-label="Nawigacja"><a href="#menu">Menu</a><a href="#o-nas">O nas</a><a href="#lokal" class="nav-cta">Odwiedź nas ↗</a></nav>
+</header>
+<main>
+<section class="hero wrap" aria-labelledby="hero">
+<div class="hero-content">
+<p class="eyebrow"><span class="dot"></span> STREET FOOD / SMASH BURGERS</p>
+<h1 id="hero">MAŁO<br>GADANIA.<br><em>DUŻO SMAKU.</em></h1>
+<p>Chrupiące brzegi. Roztopiony cheddar. Miękka bułka. Smash burgery bez zbędnych dodatków.</p>
+<a class="btn" href="#menu">Sprawdź menu <span>↘</span></a>
+</div>
+<div class="hero-image"><img src="assets/burger.webp" alt="Podwójny smash burger z cheddarem i ogórkiem"><span class="image-label">THE CLASSIC DOUBLE</span></div>
+</section>
+<div class="strip" aria-hidden="true"><div>SMASH BURGERS <b>✳</b> CRISPY FRIES <b>✳</b> GOOD FOOD <b>✳</b> SMASH BURGERS <b>✳</b> CRISPY FRIES <b>✳</b> GOOD FOOD</div></div>
+<section id="menu" class="wrap menu-section" aria-labelledby="menu-title">
+<div class="section-top"><div><p class="eyebrow">CO DZIŚ JEMY?</p><h2 id="menu-title">MENU<span>.</span></h2></div><p>Przykładowe menu i ceny. Nie stanowią oferty prawdziwego lokalu.</p></div>
+<div class="filters" role="group" aria-label="Filtruj menu">
+<button type="button" class="filter active" data-filter="all" aria-pressed="true">Wszystko</button>
+<button type="button" class="filter" data-filter="burger" aria-pressed="false">Burgery</button>
+<button type="button" class="filter" data-filter="side" aria-pressed="false">Dodatki</button>
+<button type="button" class="filter" data-filter="drink" aria-pressed="false">Napoje</button>
+</div>
+<div class="menu-grid">
+<article class="menu-item" data-category="burger"><div><span class="tag">KLASYK</span><h3>Classic Smash</h3><p>Wołowina, cheddar, ogórek, cebula, sos house.</p></div><strong>26 zł</strong></article>
+<article class="menu-item" data-category="burger"><div><span class="tag">DOUBLE</span><h3>Double Trouble</h3><p>Podwójna wołowina, podwójny cheddar, ogórek i sos house.</p></div><strong>34 zł</strong></article>
+<article class="menu-item" data-category="burger"><div><h3>Hot Yard</h3><p>Wołowina, cheddar, jalapeño, pikantny sos.</p></div><strong>30 zł</strong></article>
+<article class="menu-item" data-category="burger"><div><h3>Onion Smash</h3><p>Wołowina, smażona cebula, cheddar, musztarda.</p></div><strong>29 zł</strong></article>
+<article class="menu-item" data-category="side"><div><h3>Golden Fries</h3><p>Chrupiące frytki z solą.</p></div><strong>12 zł</strong></article>
+<article class="menu-item" data-category="side"><div><h3>Loaded Fries</h3><p>Frytki z sosem serowym i prażoną cebulką.</p></div><strong>19 zł</strong></article>
+<article class="menu-item" data-category="drink"><div><h3>Domowa lemoniada</h3><p>Cytryna, mięta, lód.</p></div><strong>12 zł</strong></article>
+<article class="menu-item" data-category="drink"><div><h3>Napój 330 ml</h3><p>Cola lub napój cytrynowy.</p></div><strong>8 zł</strong></article>
+</div>
+<p id="menu-status" class="sr-only" aria-live="polite"></p>
+</section>
+<section class="story" id="o-nas">
+<div class="wrap story-grid"><img src="assets/fries.webp" loading="lazy" alt="Złociste chrupiące frytki na papierze w kratkę">
+<div class="story-copy"><p class="eyebrow">PROSTO Z GRILLA</p><h2>DOBRE<br>DO OSTATNIEGO<br>KĘSA<span>.</span></h2><p>SMASH YARD stawia na prostotę: mocno przypieczone burgery, wyraziste sosy i klasyczne dodatki.</p><a href="#menu" class="text-link">Wróć do menu ↗</a></div></div>
+</section>
+<section id="lokal" class="wrap visit"><div><p class="eyebrow">NA MIEJSCU / NA WYNOS</p><h2>WPADNIJ<br>NA SMASHA<span>.</span></h2></div><div class="visit-info"><h3>Twój lokal tutaj</h3><p>W docelowej stronie znajdą się prawdziwy adres, godziny otwarcia, mapa i kontakt do restauracji.</p><p class="notice">To demonstracja — nie przyjmujemy zamówień.</p><a class="btn dark" href="../../index.html#contact">Kontakt z WebCraft ↗</a></div></section>
+</main>
+<footer><div class="wrap footer"><a class="logo" href="#">SMASH<span>YARD.</span></a><p>Projekt koncepcyjny · WebCraft</p><a href="../../index.html#projects">Wróć do portfolio ↑</a></div></footer>
+</body>
+</html>
